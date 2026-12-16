@@ -32,7 +32,7 @@ Barrels are powerups, H gives the ship health and D gives temporary Turret buffs
 <img width="1078" height="718" alt="Screenshot 2026-12-16 at 11 46 02 AM" src="https://github.com/user-attachments/assets/fa596eec-9367-42c2-9b3c-9e501110104e" />
 
 
-[Link to Source Code]([https://github.com/Marzladon/GameDev1Portfolio26-27/tree/main/src/Intergalactic_Junkyard](https://github.com/mckay297/GameDevGroup4/tree/main/src/Labyrinthine))
+[Link to Source Code]([https://github.com/Marzladon/GameDev1Portfolio26-27/tree/main/src/Intergalactic_Junkyard](https://github.com/mckay297/GameDevGroup4/tree/main/src/Labyrinthine)
 
 ## How To Run
 Built With Processing.
