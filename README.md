@@ -8,7 +8,7 @@
 
 ![IntergalacticJunkyardGameOver](https://github.com/Marzladon/GameDev1Portfolio26-27/blob/main/images/ijgameover.png?raw=true)
 
-[Link to Source Code](https://github.com/Marzladon/GameDev1Portfolio26-27/tree/main/src/Intergalactic_Junkyard)
+[Link to Source Code](https://github.com/mckay297/GameDevGroup4/tree/main/src/Labyrinthine)
 
 ## How To Run
 Built With Processing.
